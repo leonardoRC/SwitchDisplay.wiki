@@ -1,7 +1,7 @@
-Download The extension using the link https://github.com/leonardoRC/SwitchDisplay/archive/v0.0.2.zip
+Download The extension using the link https://github.com/konnogatto/SwitchDisplay/releases/download/v0.0.2/Release_0_0_2.pext
  file then just drag and drop the file to Playnite's main window while it's running in Desktop mode. You will be prompted with installation dialog and after installation is complete you can change the screen selection at the Settings menu.
 
-
+![settings](https://github.com/leonardoRC/SwitchDisplay/blob/master/Settings.png)
 
 
 Fixing problems
